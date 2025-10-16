@@ -385,4 +385,3 @@ Tính năng 2FA được triển khai bằng cách sử dụng các thư viện 
 
 Đóng góp và báo cáo lỗi được chào đón. Vui lòng mở issue hoặc pull request.
 
-helooo tui la Thi
